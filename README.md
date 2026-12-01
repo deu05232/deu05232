@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hyewon Kim
 
-<!--
-**deu05232/deu05232** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ph.D. student at Jeonbuk National University, working on Information Retrieval and Natural Language Processing.
 
-Here are some ideas to get you started:
+> How can we better understand user intent and connect users with relevant information?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Information Retrieval & Neural Search
+- Instruction-Aware Retrieval
+- Representation Learning
+- Generative & Agentic Retrieval
+
+## Selected Research
+
+| Project | Venue |
+| --- | --- |
+| [Query-Preserving Regularization](https://github.com/deu05232/Inst_IR_QPR) | ECIR 2026 |
+| [Revisiting Promptriever](https://github.com/deu05232/Revisiting_Promptriever) | SIGIR-AP 2026 |
+
+## Links
+
+[Personal Homepage & Publications](https://deu05232.github.io/)
